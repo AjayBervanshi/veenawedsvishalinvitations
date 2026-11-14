@@ -10,9 +10,9 @@ export const weddingData: WeddingData = {
   brideParents: "Shri. Ramesh Singh & Smt. Saraswati Singh",
   groomParents: "Shri. Suresh Singh & Smt. Kamla Singh",
   hostMessage: "Cordially invite you to join in the joyous multiday wedding festivities and sacred ceremonies of their beloved children",
-  venueName: "Hotel Adarsh Vatika | Banquet Hall",
+  venueName: "Hotel Adarsh Vatika Gardenia 1 | Banquet Hall",
   venueAddress: "Ballia, Uttar Pradesh, India",
-  googleMapsUrl: "https://maps.google.com/?q=Hotel+Adarsh+Vatika+Banquet+Hall+Ballia+Uttar+Pradesh",
+  googleMapsUrl: "https://maps.google.com/?q=Hotel+Adarsh+Vatika+Gardenia+1+Banquet+Hall+Ballia+Uttar+Pradesh",
   events: [
     {
       id: "haldi",
@@ -62,7 +62,7 @@ export const weddingData: WeddingData = {
       hindiTitle: "शुभ विवाह (सात फेरे)",
       date: "Monday, 30 Nov 2026",
       time: "Baraat: 7:00 PM | Varmala: 8:30 PM | Phere: 10:00 PM",
-      venue: "Hotel Adarsh Vatika | Banquet Hall in Ballia, Uttar Pradesh",
+      venue: "Hotel Adarsh Vatika Gardenia 1 | Banquet Hall in Ballia, Uttar Pradesh",
       dressCode: "Traditional Indian Attire (पारंपरिक परिधान)",
       description: "Taking the seven sacred vows around the holy fire as Veena Singh and Vishal Singh unite for eternity amidst Vedic chants.",
       iconName: "Flame",

@@ -463,7 +463,7 @@ export const MandirFullCanvas: React.FC = () => {
                   </div>
 
                   <p className="font-body text-xs text-[#ab5626] font-bold tracking-wider mt-1.5">
-                    Hotel Adarsh Vatika • Ballia, Uttar Pradesh
+                    Hotel Adarsh Vatika Gardenia 1 • Ballia, Uttar Pradesh
                   </p>
                 </div>
 
@@ -890,7 +890,7 @@ export const MandirFullCanvas: React.FC = () => {
             || ॐ सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ||
           </p>
           <p className="font-body text-[11px] text-[#dcd0ff]/80 mt-1">
-            Veena Singh & Vishal Singh Wedding • Hotel Adarsh Vatika, Ballia • {weddingData.hashtag}
+            Veena Singh & Vishal Singh Wedding • Hotel Adarsh Vatika Gardenia 1, Ballia • {weddingData.hashtag}
           </p>
         </div>
       </footer>
